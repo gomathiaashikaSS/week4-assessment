@@ -1,0 +1,43 @@
+
+[
+  {
+    "text": "Name: Arun Kumar. Skills: Python, SQL, Machine Learning. Experience: 3 years.",
+    "expected": {
+      "name": "Arun Kumar",
+      "skills": ["Python", "SQL", "Machine Learning"],
+      "years_experience": 3
+    }
+  },
+  {
+    "text": "Name: Priya Sharma. Skills: Java, React, HTML. Experience: 2 years.",
+    "expected": {
+      "name": "Priya Sharma",
+      "skills": ["Java", "React", "HTML"],
+      "years_experience": 2
+    }
+  },
+  {
+    "text": "Name: Rahul Verma. Skills: AWS, Docker, Kubernetes. Experience: 5 years.",
+    "expected": {
+      "name": "Rahul Verma",
+      "skills": ["AWS", "Docker", "Kubernetes"],
+      "years_experience": 5
+    }
+  },
+  {
+    "text": "Name: Sneha R. Skills: Python, NLP, Deep Learning. Experience: 4 years.",
+    "expected": {
+      "name": "Sneha R",
+      "skills": ["Python", "NLP", "Deep Learning"],
+      "years_experience": 4
+    }
+  },
+  {
+    "text": "Name: Kiran Das. Skills: Excel, Power BI, SQL. Experience: 1 year.",
+    "expected": {
+      "name": "Kiran Das",
+      "skills": ["Excel", "Power BI", "SQL"],
+      "years_experience": 1
+    }
+  }
+]

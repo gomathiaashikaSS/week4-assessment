@@ -1,0 +1,17 @@
+
+ticket_id,text,category,priority
+1,My payment was deducted twice,Billing,High
+2,I need a refund for my order,Billing,Medium
+3,My invoice has the wrong amount,Billing,High
+4,How can I update my payment method?,Billing,Low
+5,My subscription payment failed,Billing,High
+6,The application crashes when I log in,Technical,High
+7,The website is loading very slowly,Technical,Medium
+8,I cannot upload my document,Technical,High
+9,The search feature is not working,Technical,Medium
+10,The mobile application shows an error,Technical,High
+11,I forgot my account password,Account,Medium
+12,Please change my registered email,Account,Medium
+13,My account has been locked,Account,High
+14,I want to delete my account,Account,Low
+15,I cannot access my profile,Account,High
